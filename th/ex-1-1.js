@@ -7,6 +7,9 @@
 */
 
 // Start coding here
+function exponentialNumber(numbers) {
+  return numbers.map((number) => number * number);
+}
 
 const numbers1 = [3, 5, 10, 12];
 console.log(exponentialNumber(numbers1)); // [ 9, 25, 100, 144 ]
